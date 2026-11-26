@@ -1,10 +1,27 @@
+
+
 public class Main {
 
-    static void main(String[] args) {
+    public static void main(String[] args) {
 
         GameShop shop = new GameShop("PixelPlanet");
 
-        System.out.println("=== ");
+        System.out.println("=== Willkommen bei PixelPlanet ===");
+        System.out.println("Der Shop wird geöffnet...\n");
+
+        //Schüler 1 - Videospiel
+
+        //Schüler 2 - Spielkonsole
+
+
+        //Schüler 3 - Controller
+        Controller controller = new Controller("Xbox Wireless Controller", 59.99, "Schwarz", true);
+        controller.registerProduct(shop);
+
+        //Schüler 4 - Gaming-Headset
+
+        shop.showStatus();
+
 
     }
 
