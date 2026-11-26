@@ -18,7 +18,9 @@ public class Main {
         Controller controller = new Controller("Xbox Wireless Controller", 59.99, "Schwarz", true);
         controller.registerProduct(shop);
 
-        //Schüler 4 - Gaming-Headset
+        //Schüler 4 - Gaming-Headset :
+        Headset headset = new Headset("Air", "Apple", true, 549.00);
+        headset.addToShop(shop);
 
         shop.showStatus();
 
