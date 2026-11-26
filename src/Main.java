@@ -10,6 +10,8 @@ public class Main {
         System.out.println("Der Shop wird geöffnet...\n");
 
         //Schüler 1 - Videospiel
+        VideoGame videoGame = new VideoGame("GTA IV", 89.99, "Action");
+        videoGame.registerProduct(shop);
 
         //Schüler 2 - Spielkonsole
 
