@@ -1,0 +1,245 @@
+GAMESHOP – VOLLSTÄNDIGER PSEUDOCODE
+
+1. PROJEKTSTRUKTUR
+GameShop/
+    .gitignore
+    src/
+        Main.java          (Dozent)
+        GameShop.java      (Dozent)
+        VideoGame.java     (Schüler 1)
+        Console.java       (Schüler 2)
+        Controller.java    (Schüler 3)
+        Headset.java       (Schüler 4)
+
+####################################################################
+
+2. ALLGEMEINER PSEUDOCODE
+START
+    Erstelle einen GameShop namens "PixelPlanet"
+    Begrüße den Benutzer
+    Erstelle ein Videospiel und füge es dem Shop hinzu
+    Erstelle eine Spielkonsole und füge sie dem Shop hinzu
+    Erstelle einen Controller und füge ihn dem Shop hinzu
+    Erstelle ein Gaming-Headset und füge es dem Shop hinzu
+    Zeige die Shop-Übersicht an:
+        Name des Shops
+        Anzahl der Produkte
+        Gesamtwert aller Produkte
+ENDE
+
+####################################################################
+
+3. GameShop.java – DOZENT
+KLASSE GameShop
+    PRIVATE ATTRIBUTE
+        name : Text
+        productCount : Ganzzahl
+        totalValue : Dezimalzahl
+
+    KONSTRUKTOR(name)
+        Speichere den übergebenen Namen
+        Setze productCount auf 0
+        Setze totalValue auf 0
+    ENDE KONSTRUKTOR
+
+    METHODE addProduct(productName, price)
+        Erhöhe productCount um 1
+        Addiere price zu totalValue
+        Gib den Produktnamen und den Preis aus
+    ENDE METHODE
+
+    METHODE showStatus()
+        Gib "Shop-Übersicht" aus
+        Gib name aus
+        Gib productCount aus
+        Gib totalValue aus
+    ENDE METHODE
+ENDE KLASSE
+
+####################################################################
+
+4. Main.java – DOZENT UND SCHÜLER
+KLASSE Main
+    METHODE main()
+        Erstelle GameShop-Objekt shop mit Name "PixelPlanet"
+        Gib Begrüßung aus
+        Gib "Der Shop wird geöffnet..." aus
+
+        // Schüler 1
+        Erstelle VideoGame-Objekt game
+            Name = "Minecraft"
+            Preis = 29,99
+            Genre = "Sandbox"
+        Rufe game.registerProduct(shop) auf
+
+        // Schüler 2
+        Erstelle Console-Objekt console
+            Name = "PlayStation 5"
+            Preis = 499,99
+            Speicher = 1000 GB
+        Rufe console.registerProduct(shop) auf
+
+        // Schüler 3
+        Erstelle Controller-Objekt controller
+            Name = "Xbox Controller"
+            Preis = 59,99
+            Kabellos = WAHR
+        Rufe controller.registerProduct(shop) auf
+
+        // Schüler 4
+        Erstelle Headset-Objekt headset
+            Name = "Gaming Headset"
+            Preis = 49,99
+            Mikrofon = WAHR
+        Rufe headset.registerProduct(shop) auf
+
+        Rufe shop.showStatus() auf
+    ENDE METHODE
+ENDE KLASSE
+
+####################################################################
+
+Hinweis: Im Grundprojekt bleiben die vier Schülerbereiche leer.
+Jeder Schüler ergänzt später seinen eigenen Bereich.
+
+5. VideoGame.java – SCHÜLER 1
+KLASSE VideoGame
+    PRIVATE ATTRIBUTE
+        name : Text
+        price : Dezimalzahl
+        genre : Text
+
+    KONSTRUKTOR(name, price, genre)
+        Speichere name
+        Speichere price
+        Speichere genre
+    ENDE KONSTRUKTOR
+
+    METHODE registerProduct(shop)
+        Rufe shop.addProduct(name, price) auf
+    ENDE METHODE
+ENDE KLASSE
+
+6. Console.java – SCHÜLER 2
+KLASSE Console
+    PRIVATE ATTRIBUTE
+        name : Text
+        price : Dezimalzahl
+        storage : Ganzzahl
+
+    KONSTRUKTOR(name, price, storage)
+        Speichere name
+        Speichere price
+        Speichere storage
+    ENDE KONSTRUKTOR
+
+    METHODE registerProduct(shop)
+        Rufe shop.addProduct(name, price) auf
+    ENDE METHODE
+ENDE KLASSE
+
+####################################################################
+
+7. Controller.java – SCHÜLER 3
+KLASSE Controller
+    PRIVATE ATTRIBUTE
+        name : Text
+        price : Dezimalzahl
+        wireless : Wahrheitswert
+
+    KONSTRUKTOR(name, price, wireless)
+        Speichere name
+        Speichere price
+        Speichere wireless
+    ENDE KONSTRUKTOR
+
+    METHODE registerProduct(shop)
+        Rufe shop.addProduct(name, price) auf
+    ENDE METHODE
+ENDE KLASSE
+
+####################################################################
+
+8. Headset.java – SCHÜLER 4
+KLASSE Headset
+    PRIVATE ATTRIBUTE
+        name : Text
+        price : Dezimalzahl
+        microphone : Wahrheitswert
+
+    KONSTRUKTOR(name, price, microphone)
+        Speichere name
+        Speichere price
+        Speichere microphone
+    ENDE KONSTRUKTOR
+
+    METHODE registerProduct(shop)
+        Rufe shop.addProduct(name, price) auf
+    ENDE METHODE
+ENDE KLASSE
+
+####################################################################
+
+9. ZUSAMMENARBEIT ÜBER GITHUB – PSEUDOCODE
+START
+    Projektleiter erstellt Grundprojekt
+    Projektleiter lädt Grundprojekt auf GitHub hoch
+    Projektleiter lädt vier Mitarbeiter ein
+
+    JEDER MITARBEITER
+        Klone das Repository
+        Öffne das Projekt in IntelliJ
+        Aktualisiere den lokalen Projektstand
+        Erstelle die eigene Java-Klasse
+        Ergänze den eigenen Bereich in Main.java
+        Teste das Programm
+        Merke die Änderungen vor
+        Erstelle einen Commit
+        Lade die Änderungen der anderen Entwickler herunter
+
+        WENN ein Merge-Konflikt existiert
+            Überprüfe die betroffenen Dateien
+            Löse den Konflikt gemeinsam
+            Merke die korrigierten Dateien vor
+            Erstelle einen Merge-Commit
+        ENDE WENN
+
+        Teste das zusammengeführte Programm
+        Lade die Änderungen auf GitHub hoch
+    ENDE JEDER MITARBEITER
+
+    Projektleiter aktualisiert sein lokales Projekt
+    Projektleiter testet das vollständige Programm
+ENDE
+
+####################################################################
+
+10. GIT-BEFEHLE FÜR JEDEN SCHÜLER
+Vor der Arbeit:
+    git status
+    git pull --no-rebase
+
+Nach der Arbeit:
+    git status
+    git add src/
+    git commit -m "Eigene Produktklasse implementiert"
+    git pull --no-rebase
+
+Eventuelle Konflikte lösen und Programm testen, dann:
+    git push
+
+####################################################################
+
+11. ERWARTETE PROGRAMMAUSGABE
+=== Willkommen bei PixelPlanet ===
+Der Shop wird geöffnet...
+
+Produkt hinzugefügt: Minecraft - 29,99 Euro
+Produkt hinzugefügt: PlayStation 5 - 499,99 Euro
+Produkt hinzugefügt: Xbox Controller - 59,99 Euro
+Produkt hinzugefügt: Gaming Headset - 49,99 Euro
+
+=== Shop-Übersicht ===
+Shop: PixelPlanet
+Produkte: 4
+Warenwert: 639,96 Euro
