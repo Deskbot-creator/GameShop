@@ -1,3 +1,5 @@
+import java.io.Console;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -10,10 +12,11 @@ public class Main {
         //Schüler 1 - Videospiel
 
         //Schüler 2 - Spielkonsole
-        Console console = new Console("PlayStation 5", 499.00,1000);
-        console.registerProduct(shop);
+
 
         //Schüler 3 - Controller
+        Controller controller = new Controller("Xbox Wireless Controller", 59.99, "Schwarz", true);
+        controller.registerProduct(shop);
 
         //Schüler 4 - Gaming-Headset
 
