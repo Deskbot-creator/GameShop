@@ -1,0 +1,23 @@
+public class Main {
+
+    public static void main(String[] args) {
+
+        GameShop shop = new GameShop("PixelPlanet");
+
+        System.out.println("=== Willkommen bei PixelPlanet ===");
+        System.out.println("Der Shop wird geöffnet...\n");
+
+        //Schüler 1 - Videospiel
+
+        //Schüler 2 - Spielkonsole
+
+        //Schüler 3 - Controller
+
+        //Schüler 4 - Gaming-Headset
+
+        shop.showStatus();
+
+    }
+
+
+}
