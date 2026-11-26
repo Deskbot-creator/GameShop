@@ -10,6 +10,8 @@ public class Main {
         //Schüler 1 - Videospiel
 
         //Schüler 2 - Spielkonsole
+        Console console = new Console("PlayStation 5", 499.00,1000);
+        console.registerProduct(shop);
 
         //Schüler 3 - Controller
 
